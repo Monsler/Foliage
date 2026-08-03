@@ -1,0 +1,9 @@
+/home/monsler/Документы/Foliage/bin/Debug/netstandard2.1/Foliage.deps.json
+/home/monsler/Документы/Foliage/bin/Debug/netstandard2.1/Foliage.dll
+/home/monsler/Документы/Foliage/bin/Debug/netstandard2.1/Foliage.pdb
+/home/monsler/Документы/Foliage/obj/Debug/netstandard2.1/Foliage.csproj.AssemblyReference.cache
+/home/monsler/Документы/Foliage/obj/Debug/netstandard2.1/Foliage.GeneratedMSBuildEditorConfig.editorconfig
+/home/monsler/Документы/Foliage/obj/Debug/netstandard2.1/Foliage.csproj.CoreCompileInputs.cache
+/home/monsler/Документы/Foliage/obj/Debug/netstandard2.1/Foliage.sourcelink.json
+/home/monsler/Документы/Foliage/obj/Debug/netstandard2.1/Foliage.dll
+/home/monsler/Документы/Foliage/obj/Debug/netstandard2.1/Foliage.pdb

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "UwvOjBdjMqo=",
+  "success": true,
+  "projectFilePath": "/home/monsler/Документы/Foliage/Foliage.csproj",
+  "expectedPackageFiles": [
+    "/home/monsler/.nuget/packages/netstandard.library.ref/2.1.0/netstandard.library.ref.2.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

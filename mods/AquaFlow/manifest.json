@@ -1,0 +1,10 @@
+{
+  "id": "aquaflow",
+  "name": "AquaFlow",
+  "version": "1.0.0",
+  "author": "Monsler",
+  "description": "Minecraft-style flowing water, but with VOIMA's continuous slab heights instead of 8 discrete levels. Water falls, spreads, fills holes and settles to a real equilibrium level.",
+  "foliageVersion": ">=1.0.0",
+  "assembly": "AquaFlow.dll",
+  "dependencies": []
+}

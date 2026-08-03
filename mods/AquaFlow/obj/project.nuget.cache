@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "L0l5ogoLt50=",
+  "success": true,
+  "projectFilePath": "/home/monsler/Документы/Foliage/mods/AquaFlow/AquaFlow.csproj",
+  "expectedPackageFiles": [
+    "/home/monsler/.nuget/packages/netstandard.library.ref/2.1.0/netstandard.library.ref.2.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

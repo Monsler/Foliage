@@ -1,0 +1,11 @@
+/home/monsler/Документы/Foliage/mods/AquaFlow/bin/Debug/AquaFlow.deps.json
+/home/monsler/Документы/Foliage/mods/AquaFlow/bin/Debug/AquaFlow.dll
+/home/monsler/Документы/Foliage/mods/AquaFlow/bin/Debug/AquaFlow.pdb
+/home/monsler/Документы/Foliage/mods/AquaFlow/obj/Debug/AquaFlow.csproj.AssemblyReference.cache
+/home/monsler/Документы/Foliage/mods/AquaFlow/obj/Debug/AquaFlow.GeneratedMSBuildEditorConfig.editorconfig
+/home/monsler/Документы/Foliage/mods/AquaFlow/obj/Debug/AquaFlow.AssemblyInfoInputs.cache
+/home/monsler/Документы/Foliage/mods/AquaFlow/obj/Debug/AquaFlow.AssemblyInfo.cs
+/home/monsler/Документы/Foliage/mods/AquaFlow/obj/Debug/AquaFlow.csproj.CoreCompileInputs.cache
+/home/monsler/Документы/Foliage/mods/AquaFlow/obj/Debug/AquaFlow.sourcelink.json
+/home/monsler/Документы/Foliage/mods/AquaFlow/obj/Debug/AquaFlow.dll
+/home/monsler/Документы/Foliage/mods/AquaFlow/obj/Debug/AquaFlow.pdb
